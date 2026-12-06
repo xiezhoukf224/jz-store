@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796522131388,
+  "generatedAt": 1796522930713,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -20,5 +20,114 @@
       "其他"
     ]
   },
-  "items": []
+  "items": [
+    {
+      "id": "1b399db58dac129b",
+      "itemId": "watch-eye",
+      "kind": "plugin",
+      "name": "ai之眼",
+      "description": "让外部ai看到数据，执行操作",
+      "version": "1.0.0",
+      "category": "消息与机器人",
+      "official": true,
+      "reviewed": true,
+      "reviewedBy": "3276987565",
+      "reviewedAt": 1796522715737,
+      "selfReview": true,
+      "author": {
+        "id": "5b696efd6ddeb0cc",
+        "nickname": "3276987565",
+        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796522929781",
+        "role": "super"
+      },
+      "permissions": [
+        "watch.read",
+        "watch.write",
+        "chat.read",
+        "chat.send"
+      ],
+      "manifest": {
+        "id": "watch-eye",
+        "name": "手表之眼",
+        "version": "1.0.0",
+        "author": "JZ WebUI",
+        "description": "把手表变成 AI 能看懂、能调用的数据：电量、定位、健康、通讯录、闹钟和设置，通过 MCP 交给 Claude、Cursor、Cherry Studio 等 AI 客户端。",
+        "homepage": "https://github.com/xiezhoukf224/xtc-xzJZ",
+        "main": "main.js",
+        "cover": "cover.png",
+        "icon": "robot",
+        "permissions": [
+          "watch.read",
+          "watch.write",
+          "chat.read",
+          "chat.send"
+        ],
+        "config": [
+          {
+            "key": "allowWrite",
+            "label": "允许 AI 修改手表和发消息",
+            "type": "boolean",
+            "default": false,
+            "hint": "关闭时只读；打开后 AI 才能发消息、改音量、开关上课禁用",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "allowGroupSend",
+            "label": "允许 AI 往家庭群发消息",
+            "type": "boolean",
+            "default": false,
+            "hint": "默认只允许单聊，避免 AI 在群里刷屏",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "maskPhone",
+            "label": "对 AI 隐藏完整号码",
+            "type": "boolean",
+            "default": true,
+            "hint": "通讯录和手表号码中间四位会变成 *",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "cacheMinutes",
+            "label": "健康/设置缓存（分钟）",
+            "type": "number",
+            "default": 10,
+            "hint": "缓存越短数据越新，调用平台接口也越频繁",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "mcpLocalOnly",
+            "label": "MCP 只允许本机连接",
+            "type": "boolean",
+            "default": true,
+            "hint": "关闭后局域网内其他设备也能连，务必确认网络环境可信",
+            "placeholder": "",
+            "options": []
+          }
+        ],
+        "ui": {
+          "title": "手表之眼",
+          "entry": "ui/index.html"
+        }
+      },
+      "sha256": "a9909d239f8eed7e4d8fcfa74c453c8a3ffa79f3db25fcf63c33ce45758ab051",
+      "size": 1253408,
+      "filename": "ai之眼-1.0.0.zip",
+      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+        "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip"
+      ],
+      "screenshots": [],
+      "publishedAt": 1796522724088,
+      "localFile": "/api/store/file/1b399db58dac129b"
+    }
+  ]
 }
