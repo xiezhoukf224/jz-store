@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796535062088,
+  "generatedAt": 1796536426661,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -29,6 +29,148 @@
     ]
   },
   "items": [
+    {
+      "id": "a8e113e30b007f24",
+      "itemId": "xz-bot-enhanced",
+      "kind": "plugin",
+      "name": "xz-bot增强",
+      "description": "可以让ai知道手表信息，操作手表，直接调用",
+      "version": "1.0.0",
+      "category": "消息与机器人",
+      "official": true,
+      "reviewed": true,
+      "reviewedBy": "蟹粥",
+      "reviewedAt": 1796536417144,
+      "selfReview": true,
+      "author": {
+        "id": "5b696efd6ddeb0cc",
+        "nickname": "蟹粥",
+        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523819066",
+        "role": "super"
+      },
+      "permissions": [
+        "watch.read",
+        "http"
+      ],
+      "manifest": {
+        "id": "xz-bot-enhanced",
+        "name": "xz-bot增强",
+        "version": "1.0.0",
+        "author": "JZ WebUI",
+        "description": "让 JZ 内置 AI 直接看见手表：把电量、定位、健康、睡眠、心率、体温、闹钟和设置注入系统提示词，自动回复和 AI 自检都会带上实时上下文。",
+        "homepage": "https://github.com/xiezhoukf224/xtc-xzJZ",
+        "main": "main.js",
+        "cover": "cover.png",
+        "icon": "robot",
+        "permissions": [
+          "watch.read",
+          "http"
+        ],
+        "config": [
+          {
+            "key": "enabled",
+            "label": "启用内置 AI 增强",
+            "type": "boolean",
+            "default": true,
+            "hint": "关闭后不再生成或注入手表上下文",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "webuiUrl",
+            "label": "WebUI 地址",
+            "type": "text",
+            "default": "http://127.0.0.1:8787",
+            "hint": "后台同步要访问的地址，端口以实际启动为准",
+            "placeholder": "http://127.0.0.1:8787",
+            "options": []
+          },
+          {
+            "key": "accessToken",
+            "label": "访问令牌（后台同步用）",
+            "type": "password",
+            "default": "",
+            "hint": "不填也能用：打开插件页时可前台注入；填了才能关掉页面后继续同步",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "syncMinutes",
+            "label": "后台同步间隔（分钟）",
+            "type": "number",
+            "default": 3,
+            "hint": "建议 3–10 分钟；太短会增加平台接口和模型 token 消耗",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "maxChars",
+            "label": "注入内容上限（字符）",
+            "type": "number",
+            "default": 3500,
+            "hint": "只截断手表上下文，不改用户原来的提示词",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "cacheMinutes",
+            "label": "手表数据缓存（分钟）",
+            "type": "number",
+            "default": 4,
+            "hint": "健康/设置类接口的缓存时间，越短数据越新",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "includeAlarms",
+            "label": "上下文包含闹钟",
+            "type": "boolean",
+            "default": true,
+            "hint": "关闭可减少提示词长度",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "includeContacts",
+            "label": "上下文包含联系人",
+            "type": "boolean",
+            "default": false,
+            "hint": "默认关闭；开启后内置 AI 能回答联系人相关问题",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "maskPhone",
+            "label": "号码脱敏",
+            "type": "boolean",
+            "default": true,
+            "hint": "手表号码和联系人号码中间四位变成 ****",
+            "placeholder": "",
+            "options": []
+          }
+        ],
+        "ui": {
+          "title": "xz-bot增强",
+          "entry": "ui/index.html"
+        }
+      },
+      "sha256": "9f108e3fe683a9ab7045d8c194a8036fbfda1dc751994cbfbecd49f76b0b0c51",
+      "size": 575640,
+      "filename": "xz-bot增强-1.0.0.zip",
+      "contentType": "application/zip",
+      "font": null,
+      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-bot-enhanced-v1.0.0/plugin-xz-bot-enhanced-1.0.0.zip",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-bot-enhanced-v1.0.0/plugin-xz-bot-enhanced-1.0.0.zip",
+        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-bot-enhanced-v1.0.0/plugin-xz-bot-enhanced-1.0.0.zip",
+        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-bot-enhanced-v1.0.0/plugin-xz-bot-enhanced-1.0.0.zip",
+        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-bot-enhanced-v1.0.0/plugin-xz-bot-enhanced-1.0.0.zip",
+        "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-bot-enhanced-v1.0.0/plugin-xz-bot-enhanced-1.0.0.zip"
+      ],
+      "screenshots": [],
+      "publishedAt": 1796536424776,
+      "localFile": "/api/store/file/a8e113e30b007f24"
+    },
     {
       "id": "1f60bac78ff341e0",
       "itemId": "maokenzhuyuanti-maokenzhuyuanti-2",
