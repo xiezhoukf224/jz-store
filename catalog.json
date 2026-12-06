@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "name": "JZ 商店",
+  "generatedAt": 1796520805935,
+  "repository": "xiezhoukf224/jz-store",
+  "categories": {
+    "plugin": [
+      "消息与机器人",
+      "位置与安全",
+      "健康与运动",
+      "学习与工具",
+      "系统增强",
+      "其他"
+    ],
+    "theme": [
+      "深色",
+      "浅色",
+      "彩色",
+      "极简",
+      "其他"
+    ]
+  },
+  "items": [
+    {
+      "id": "92d531a254f9b614",
+      "itemId": "store-test",
+      "kind": "plugin",
+      "name": "商店测试插件",
+      "description": "用于验证商店上传、审核和安装流程的测试插件",
+      "version": "1.0.0",
+      "category": "消息与机器人",
+      "official": true,
+      "reviewed": true,
+      "reviewedBy": "3276987565",
+      "reviewedAt": 1796520732725,
+      "selfReview": true,
+      "author": {
+        "nickname": "3276987565",
+        "avatarUrl": "",
+        "role": "super"
+      },
+      "permissions": [
+        "chat.read"
+      ],
+      "manifest": {
+        "id": "store-test",
+        "name": "商店测试插件",
+        "version": "1.0.0",
+        "author": "测试作者",
+        "description": "用于验证商店上传、审核和安装流程的测试插件",
+        "homepage": "",
+        "main": "main.js",
+        "cover": "",
+        "icon": "plug",
+        "permissions": [
+          "chat.read"
+        ],
+        "config": [],
+        "ui": null
+      },
+      "sha256": "be4290e528228922587d4cf60b5a81de9b59adb513406077f1c677ca1e45b5e4",
+      "size": 519,
+      "filename": "商店测试插件-1.0.0.zip",
+      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.0/plugin-store-test-1.0.0.zip",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.0/plugin-store-test-1.0.0.zip",
+        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.0/plugin-store-test-1.0.0.zip",
+        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.0/plugin-store-test-1.0.0.zip",
+        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.0/plugin-store-test-1.0.0.zip",
+        "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.0/plugin-store-test-1.0.0.zip"
+      ],
+      "screenshots": [],
+      "publishedAt": 1796520805454,
+      "localFile": "/api/store/file/92d531a254f9b614"
+    }
+  ]
+}
