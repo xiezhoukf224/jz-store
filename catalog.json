@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796522930713,
+  "generatedAt": 1796522996136,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -36,7 +36,7 @@
       "selfReview": true,
       "author": {
         "id": "5b696efd6ddeb0cc",
-        "nickname": "3276987565",
+        "nickname": "蟹粥-运维",
         "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796522929781",
         "role": "super"
       },
