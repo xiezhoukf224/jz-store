@@ -1,13 +1,9 @@
 {
+  "schema": 1,
+  "name": "JZ 商店",
+  "generatedAt": 1796522131388,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
-    "theme": [
-      "深色",
-      "浅色",
-      "彩色",
-      "极简",
-      "其他"
-    ],
     "plugin": [
       "消息与机器人",
       "位置与安全",
@@ -15,10 +11,14 @@
       "学习与工具",
       "系统增强",
       "其他"
+    ],
+    "theme": [
+      "深色",
+      "浅色",
+      "彩色",
+      "极简",
+      "其他"
     ]
   },
-  "items": [],
-  "name": "JZ 商店",
-  "generatedAt": 1796521838869,
-  "schema": 1
+  "items": []
 }
