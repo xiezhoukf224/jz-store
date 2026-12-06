@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796524294104,
+  "generatedAt": 1796523821528,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -22,89 +22,148 @@
   },
   "items": [
     {
-      "id": "4b39759d10587bf3",
-      "itemId": "store-test",
-      "kind": "plugin",
-      "name": "商店测试插件",
-      "description": "用于验证商店上传、审核和安装流程的测试插件",
-      "version": "1.0.1",
-      "category": "消息与机器人",
+      "id": "b064463828da136d",
+      "itemId": "furry-paw",
+      "kind": "theme",
+      "name": "furry-橙色系",
+      "description": "橙色系暖色配色，随机furry背景",
+      "version": "1.0.0",
+      "category": "彩色",
       "official": true,
       "reviewed": true,
-      "reviewedBy": "测试昵称",
-      "reviewedAt": 1796521385245,
+      "reviewedBy": "蟹粥-运维",
+      "reviewedAt": 1796523125775,
       "selfReview": true,
       "author": {
-        "id": "ec1b50ac070b917d",
-        "nickname": "测试昵称",
-        "avatarUrl": "http://127.0.0.1:8899/api/user/avatar/ec1b50ac070b917d?v=1796524293158",
-        "role": "super"
-      },
-      "permissions": [],
-      "manifest": {
-        "id": "store-test",
-        "name": "商店测试插件",
-        "version": "1.0.1",
-        "author": "测试作者",
-        "description": "用于验证商店上传、审核和安装流程的测试插件",
-        "homepage": "",
-        "main": "main.js",
-        "cover": "",
-        "icon": "plug",
-        "permissions": [],
-        "config": [],
-        "ui": null
-      },
-      "sha256": "16b2669a03832f2082c002f2510758a82531021ff9e5522b6b25dcd413892af8",
-      "size": 445,
-      "filename": "商店测试插件-1.0.1.zip",
-      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.1/plugin-store-test-1.0.1.zip",
-      "downloadUrls": [
-        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.1/plugin-store-test-1.0.1.zip",
-        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.1/plugin-store-test-1.0.1.zip",
-        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.1/plugin-store-test-1.0.1.zip",
-        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.1/plugin-store-test-1.0.1.zip",
-        "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-store-test-v1.0.1/plugin-store-test-1.0.1.zip"
-      ],
-      "screenshots": [],
-      "publishedAt": 1796521389710,
-      "localFile": "/api/store/file/4b39759d10587bf3"
-    },
-    {
-      "id": "ae1565660b076f81",
-      "itemId": "store-test-theme",
-      "kind": "theme",
-      "name": "商店测试主题",
-      "description": "用于验证主题上传和安装流程",
-      "version": "1.0.0",
-      "category": "深色",
-      "official": false,
-      "reviewed": true,
-      "reviewedBy": "store-admin",
-      "reviewedAt": 1796520883496,
-      "selfReview": false,
-      "author": {
-        "id": "ec1b50ac070b917d",
-        "nickname": "测试昵称",
-        "avatarUrl": "http://127.0.0.1:8899/api/user/avatar/ec1b50ac070b917d?v=1796524293158",
+        "id": "5b696efd6ddeb0cc",
+        "nickname": "蟹粥-运维",
+        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523819066",
         "role": "super"
       },
       "permissions": [],
       "manifest": null,
-      "sha256": "177edcb7913a86a3f56e3edaf6fbd877ed3455d08c318c0c4d400a28ebdc08ed",
-      "size": 210,
-      "filename": "商店测试主题-1.0.0.json",
-      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
+      "sha256": "99e0a0d54b70be16f6abf6d768a6e49004a11a2976fb6db74a3eeb4d82c558f1",
+      "size": 16307,
+      "filename": "furry-橙色系-1.0.0.json",
+      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
       "downloadUrls": [
-        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
-        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
-        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
-        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
-        "https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json"
+        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
+        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
+        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
+        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
+        "https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json"
       ],
       "screenshots": [],
-      "publishedAt": 1796520888503,
-      "localFile": "/api/store/file/ae1565660b076f81"
+      "publishedAt": 1796523130500,
+      "localFile": "/api/store/file/b064463828da136d"
+    },
+    {
+      "id": "1b399db58dac129b",
+      "itemId": "watch-eye",
+      "kind": "plugin",
+      "name": "ai之眼",
+      "description": "让外部ai看到数据，执行操作",
+      "version": "1.0.0",
+      "category": "消息与机器人",
+      "official": true,
+      "reviewed": true,
+      "reviewedBy": "3276987565",
+      "reviewedAt": 1796522715737,
+      "selfReview": true,
+      "author": {
+        "id": "5b696efd6ddeb0cc",
+        "nickname": "蟹粥-运维",
+        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523819066",
+        "role": "super"
+      },
+      "permissions": [
+        "watch.read",
+        "watch.write",
+        "chat.read",
+        "chat.send"
+      ],
+      "manifest": {
+        "id": "watch-eye",
+        "name": "手表之眼",
+        "version": "1.0.0",
+        "author": "JZ WebUI",
+        "description": "把手表变成 AI 能看懂、能调用的数据：电量、定位、健康、通讯录、闹钟和设置，通过 MCP 交给 Claude、Cursor、Cherry Studio 等 AI 客户端。",
+        "homepage": "https://github.com/xiezhoukf224/xtc-xzJZ",
+        "main": "main.js",
+        "cover": "cover.png",
+        "icon": "robot",
+        "permissions": [
+          "watch.read",
+          "watch.write",
+          "chat.read",
+          "chat.send"
+        ],
+        "config": [
+          {
+            "key": "allowWrite",
+            "label": "允许 AI 修改手表和发消息",
+            "type": "boolean",
+            "default": false,
+            "hint": "关闭时只读；打开后 AI 才能发消息、改音量、开关上课禁用",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "allowGroupSend",
+            "label": "允许 AI 往家庭群发消息",
+            "type": "boolean",
+            "default": false,
+            "hint": "默认只允许单聊，避免 AI 在群里刷屏",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "maskPhone",
+            "label": "对 AI 隐藏完整号码",
+            "type": "boolean",
+            "default": true,
+            "hint": "通讯录和手表号码中间四位会变成 *",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "cacheMinutes",
+            "label": "健康/设置缓存（分钟）",
+            "type": "number",
+            "default": 10,
+            "hint": "缓存越短数据越新，调用平台接口也越频繁",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "mcpLocalOnly",
+            "label": "MCP 只允许本机连接",
+            "type": "boolean",
+            "default": true,
+            "hint": "关闭后局域网内其他设备也能连，务必确认网络环境可信",
+            "placeholder": "",
+            "options": []
+          }
+        ],
+        "ui": {
+          "title": "手表之眼",
+          "entry": "ui/index.html"
+        }
+      },
+      "sha256": "a9909d239f8eed7e4d8fcfa74c453c8a3ffa79f3db25fcf63c33ce45758ab051",
+      "size": 1253408,
+      "filename": "ai之眼-1.0.0.zip",
+      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
+        "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip"
+      ],
+      "screenshots": [],
+      "publishedAt": 1796522724088,
+      "localFile": "/api/store/file/1b399db58dac129b"
     }
   ]
 }
