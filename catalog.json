@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796524047045,
+  "generatedAt": 1796524054316,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -36,7 +36,7 @@
       "selfReview": true,
       "author": {
         "id": "ec1b50ac070b917d",
-        "nickname": "测试昵称2",
+        "nickname": "测试昵称",
         "avatarUrl": "http://127.0.0.1:8899/api/user/avatar/ec1b50ac070b917d?v=1796523412710",
         "role": "super"
       },
@@ -85,7 +85,7 @@
       "selfReview": false,
       "author": {
         "id": "ec1b50ac070b917d",
-        "nickname": "测试昵称2",
+        "nickname": "测试昵称",
         "avatarUrl": "http://127.0.0.1:8899/api/user/avatar/ec1b50ac070b917d?v=1796523412710",
         "role": "super"
       },
