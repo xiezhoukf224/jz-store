@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796522996136,
+  "generatedAt": 1796523130993,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -21,6 +21,42 @@
     ]
   },
   "items": [
+    {
+      "id": "b064463828da136d",
+      "itemId": "furry-paw",
+      "kind": "theme",
+      "name": "furry-橙色系",
+      "description": "橙色系暖色配色，随机furry背景",
+      "version": "1.0.0",
+      "category": "彩色",
+      "official": true,
+      "reviewed": true,
+      "reviewedBy": "蟹粥-运维",
+      "reviewedAt": 1796523125775,
+      "selfReview": true,
+      "author": {
+        "id": "5b696efd6ddeb0cc",
+        "nickname": "蟹粥-运维",
+        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796522929781",
+        "role": "super"
+      },
+      "permissions": [],
+      "manifest": null,
+      "sha256": "99e0a0d54b70be16f6abf6d768a6e49004a11a2976fb6db74a3eeb4d82c558f1",
+      "size": 16307,
+      "filename": "furry-橙色系-1.0.0.json",
+      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
+        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
+        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
+        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
+        "https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json"
+      ],
+      "screenshots": [],
+      "publishedAt": 1796523130500,
+      "localFile": "/api/store/file/b064463828da136d"
+    },
     {
       "id": "1b399db58dac129b",
       "itemId": "watch-eye",
