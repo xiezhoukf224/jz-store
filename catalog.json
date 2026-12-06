@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796520805935,
+  "generatedAt": 1796520889001,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -21,6 +21,41 @@
     ]
   },
   "items": [
+    {
+      "id": "ae1565660b076f81",
+      "itemId": "store-test-theme",
+      "kind": "theme",
+      "name": "商店测试主题",
+      "description": "用于验证主题上传和安装流程",
+      "version": "1.0.0",
+      "category": "深色",
+      "official": false,
+      "reviewed": true,
+      "reviewedBy": "store-admin",
+      "reviewedAt": 1796520883496,
+      "selfReview": false,
+      "author": {
+        "nickname": "3276987565",
+        "avatarUrl": "",
+        "role": "super"
+      },
+      "permissions": [],
+      "manifest": null,
+      "sha256": "177edcb7913a86a3f56e3edaf6fbd877ed3455d08c318c0c4d400a28ebdc08ed",
+      "size": 210,
+      "filename": "商店测试主题-1.0.0.json",
+      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
+        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
+        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
+        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json",
+        "https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-store-test-theme-v1.0.0/theme-store-test-theme-1.0.0.json"
+      ],
+      "screenshots": [],
+      "publishedAt": 1796520888503,
+      "localFile": "/api/store/file/ae1565660b076f81"
+    },
     {
       "id": "92d531a254f9b614",
       "itemId": "store-test",
