@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796536426661,
+  "generatedAt": 1796543167446,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -44,7 +44,7 @@
       "selfReview": true,
       "author": {
         "id": "5b696efd6ddeb0cc",
-        "nickname": "蟹粥",
+        "nickname": "蟹粥-运维",
         "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523819066",
         "role": "super"
       },
@@ -186,7 +186,7 @@
       "selfReview": true,
       "author": {
         "id": "5b696efd6ddeb0cc",
-        "nickname": "蟹粥",
+        "nickname": "蟹粥-运维",
         "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523819066",
         "role": "super"
       },
@@ -227,7 +227,7 @@
       "selfReview": true,
       "author": {
         "id": "5b696efd6ddeb0cc",
-        "nickname": "蟹粥",
+        "nickname": "蟹粥-运维",
         "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523819066",
         "role": "super"
       },
@@ -265,7 +265,7 @@
       "selfReview": true,
       "author": {
         "id": "5b696efd6ddeb0cc",
-        "nickname": "蟹粥",
+        "nickname": "蟹粥-运维",
         "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523819066",
         "role": "super"
       },
