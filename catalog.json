@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796534042917,
+  "generatedAt": 1796535062088,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -18,9 +18,58 @@
       "彩色",
       "极简",
       "其他"
+    ],
+    "font": [
+      "黑体",
+      "宋体",
+      "圆体",
+      "手写",
+      "艺术",
+      "其他"
     ]
   },
   "items": [
+    {
+      "id": "1f60bac78ff341e0",
+      "itemId": "maokenzhuyuanti-maokenzhuyuanti-2",
+      "kind": "font",
+      "name": "猫圆体",
+      "description": "圆角的神秘字体----凑个字数",
+      "version": "1.0.0",
+      "category": "圆体",
+      "official": true,
+      "reviewed": true,
+      "reviewedBy": "蟹粥",
+      "reviewedAt": 1796535042340,
+      "selfReview": true,
+      "author": {
+        "id": "5b696efd6ddeb0cc",
+        "nickname": "蟹粥",
+        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523819066",
+        "role": "super"
+      },
+      "permissions": [],
+      "manifest": null,
+      "sha256": "221ce3d8e2fc52f982ce9be57de3c66726ed951c8d07b0208b726763fbf7e96a",
+      "size": 5708296,
+      "filename": "猫圆体-1.0.0.ttf",
+      "contentType": "font/ttf",
+      "font": {
+        "format": "truetype",
+        "ext": ".ttf"
+      },
+      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-font-maokenzhuyuanti-maokenzhuyuanti-2-v1.0.0/font-maokenzhuyuanti-maokenzhuyuanti-2-1.0.0.ttf",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-font-maokenzhuyuanti-maokenzhuyuanti-2-v1.0.0/font-maokenzhuyuanti-maokenzhuyuanti-2-1.0.0.ttf",
+        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-font-maokenzhuyuanti-maokenzhuyuanti-2-v1.0.0/font-maokenzhuyuanti-maokenzhuyuanti-2-1.0.0.ttf",
+        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-font-maokenzhuyuanti-maokenzhuyuanti-2-v1.0.0/font-maokenzhuyuanti-maokenzhuyuanti-2-1.0.0.ttf",
+        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-font-maokenzhuyuanti-maokenzhuyuanti-2-v1.0.0/font-maokenzhuyuanti-maokenzhuyuanti-2-1.0.0.ttf",
+        "https://github.com/xiezhoukf224/jz-store/releases/download/store-font-maokenzhuyuanti-maokenzhuyuanti-2-v1.0.0/font-maokenzhuyuanti-maokenzhuyuanti-2-1.0.0.ttf"
+      ],
+      "screenshots": [],
+      "publishedAt": 1796535058158,
+      "localFile": "/api/store/file/1f60bac78ff341e0"
+    },
     {
       "id": "b064463828da136d",
       "itemId": "furry-paw",
@@ -45,6 +94,8 @@
       "sha256": "99e0a0d54b70be16f6abf6d768a6e49004a11a2976fb6db74a3eeb4d82c558f1",
       "size": 16307,
       "filename": "furry-橙色系-1.0.0.json",
+      "contentType": "application/json",
+      "font": null,
       "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
       "downloadUrls": [
         "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-theme-furry-paw-v1.0.0/theme-furry-paw-1.0.0.json",
@@ -153,6 +204,8 @@
       "sha256": "a9909d239f8eed7e4d8fcfa74c453c8a3ffa79f3db25fcf63c33ce45758ab051",
       "size": 1253408,
       "filename": "ai之眼-1.0.0.zip",
+      "contentType": "application/zip",
+      "font": null,
       "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
       "downloadUrls": [
         "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-watch-eye-v1.0.0/plugin-watch-eye-1.0.0.zip",
