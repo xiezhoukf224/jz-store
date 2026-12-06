@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796523130993,
+  "generatedAt": 1796523354844,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -37,7 +37,7 @@
       "author": {
         "id": "5b696efd6ddeb0cc",
         "nickname": "蟹粥-运维",
-        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796522929781",
+        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523353823",
         "role": "super"
       },
       "permissions": [],
@@ -73,7 +73,7 @@
       "author": {
         "id": "5b696efd6ddeb0cc",
         "nickname": "蟹粥-运维",
-        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796522929781",
+        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523353823",
         "role": "super"
       },
       "permissions": [
