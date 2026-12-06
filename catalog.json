@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "JZ 商店",
-  "generatedAt": 1796543177662,
+  "generatedAt": 1796551307887,
   "repository": "xiezhoukf224/jz-store",
   "categories": {
     "plugin": [
@@ -29,6 +29,132 @@
     ]
   },
   "items": [
+    {
+      "id": "1cea3aa433d334ea",
+      "itemId": "xz-furry-image",
+      "kind": "plugin",
+      "name": "xz-furry-微聊",
+      "description": "在微聊中向家长端发送“/furry”可以获得一张随机福瑞图片",
+      "version": "1.0.0",
+      "category": "消息与机器人",
+      "official": true,
+      "reviewed": true,
+      "reviewedBy": "蟹粥",
+      "reviewedAt": 1796551302050,
+      "selfReview": true,
+      "author": {
+        "id": "5b696efd6ddeb0cc",
+        "nickname": "蟹粥",
+        "avatarUrl": "https://xtc.xiezhoukf.top/api/user/avatar/5b696efd6ddeb0cc?v=1796523819066",
+        "role": "super"
+      },
+      "permissions": [
+        "chat.send"
+      ],
+      "manifest": {
+        "id": "xz-furry-image",
+        "name": "xz-furry-图片",
+        "version": "1.0.0",
+        "author": "JZ WebUI",
+        "description": "在微聊里发送 /furry，随机调用 FurryAPI 向当前会话发送一张横图或竖图。",
+        "homepage": "",
+        "main": "main.js",
+        "cover": "cover.png",
+        "icon": "camera",
+        "permissions": [
+          "chat.send"
+        ],
+        "config": [
+          {
+            "key": "enabled",
+            "label": "启用",
+            "type": "boolean",
+            "default": true,
+            "hint": "关闭后不再响应 /furry",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "orientation",
+            "label": "图片方向",
+            "type": "select",
+            "default": "random",
+            "hint": "横图走 mode=large，竖图走 mode=box",
+            "placeholder": "",
+            "options": [
+              {
+                "value": "random",
+                "label": "随机横/竖"
+              },
+              {
+                "value": "landscape",
+                "label": "只要横图"
+              },
+              {
+                "value": "portrait",
+                "label": "只要竖图"
+              }
+            ]
+          },
+          {
+            "key": "cooldown",
+            "label": "冷却秒数",
+            "type": "number",
+            "default": 5,
+            "hint": "同一会话两次 /furry 的最小间隔，0–120 秒",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "allowGroup",
+            "label": "允许群聊触发",
+            "type": "boolean",
+            "default": false,
+            "hint": "默认只在单聊里回应，避免家庭群被刷屏",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "sendError",
+            "label": "失败时回一句提示",
+            "type": "boolean",
+            "default": true,
+            "hint": "图库超时或图片下载失败时，向会话发一条文字提示",
+            "placeholder": "",
+            "options": []
+          },
+          {
+            "key": "apiBase",
+            "label": "图库接口",
+            "type": "text",
+            "default": "https://api.furry.ist/furry-img/",
+            "hint": "一般不用改；必须是可以直接返回图片的 http(s) 地址",
+            "placeholder": "",
+            "options": []
+          }
+        ],
+        "ui": {
+          "title": "xz-furry-图片",
+          "entry": "ui/index.html"
+        }
+      },
+      "sha256": "abda6c742d3d5373b58f67c163a4416775e2c081a2081ecb081ab7847089eb37",
+      "size": 540325,
+      "filename": "xz-furry-微聊-1.0.0.zip",
+      "contentType": "application/zip",
+      "font": null,
+      "assetUrl": "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-furry-image-v1.0.0/plugin-xz-furry-image-1.0.0.zip",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-furry-image-v1.0.0/plugin-xz-furry-image-1.0.0.zip",
+        "https://ghproxy.net/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-furry-image-v1.0.0/plugin-xz-furry-image-1.0.0.zip",
+        "https://ghfast.top/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-furry-image-v1.0.0/plugin-xz-furry-image-1.0.0.zip",
+        "https://ghproxy.link/https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-furry-image-v1.0.0/plugin-xz-furry-image-1.0.0.zip",
+        "https://github.com/xiezhoukf224/jz-store/releases/download/store-plugin-xz-furry-image-v1.0.0/plugin-xz-furry-image-1.0.0.zip"
+      ],
+      "screenshots": [],
+      "publishedAt": 1796551307358,
+      "localFile": "/api/store/file/1cea3aa433d334ea"
+    },
     {
       "id": "a8e113e30b007f24",
       "itemId": "xz-bot-enhanced",
